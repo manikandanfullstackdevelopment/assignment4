@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="calculate.css">
+
+</head>
+<body>
+    <header>
+        <h1>PORTFOLIO</h1>
+        <br><br>
+    </header>
+    <nav>
+        <ul class="one">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#about">ABOUT US</a></li>
+            <li><a href="#project">OUR PROJECT</a></li>
+            <li><a href="#form">CONTACT FORM</a></li>
+        </ul>
+    </nav><br><br>
+    <main>
+        <section>
+            <h1 id="about">ABOUT ME:</h1>
+            <img src="pic.jpg" alt=""width="300px"; height="300px">
+            <h3>I AM MANIKANDAN</h3><br>
+            <h3>FULL STACK DEVELOPER</h3><br>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero reiciendis, voluptatibus hic fuga 
+                eaque at. Inventore expedita neque labore, non adipisci perspiciatis qui, obcaecati, nesciunt 
+                ratione in fuga? Perferendis, odit.</p><br><br>
+        </section>
+        <section>
+            <h1 id="project">OUR PROJECT:</h1><br>
+            <h2>calculator</h2>
+               <div class="calculator">
+            <input type="text" placeholder="0" id="output-screen">
+            
+            <button onclick="clear()">CL</button>
+            <button onclick="del()">DEL</button>
+            <button onclick="display('%')">%</button>
+            <button onclick="display('/')">/</button>
+            <button onclick="display('7')">7</button>
+            <button onclick="display('8')">8</button>
+            <button onclick="display('9')">9</button>
+            <button onclick="display('*')">*</button>
+            <button onclick="display('4')">4</button>
+            <button onclick="display('5')">5</button>
+            <button onclick="display('6')">6</button>
+            <button onclick="display('-')">-</button>
+            <button onclick="display('1')">1</button>
+            <button onclick="display('2')">2</button>
+            <button onclick="display('3')">3</button>
+            <button onclick="display('+')">+</button>
+            <button onclick="display('.')">.</button>
+            <button onclick="display('0')">0</button>
+            <button onclick="calculate('=')" class="equal">=</button>
+        </div>
+
+
+        </section>
+        <section>
+            <h1>FLOWER SHOP</h1>
+            <header>
+                <nav>
+                    <a href="">
+                        <img  src="flower1.jpeg" alt="" height="70" class="one">
+                    </a><br><br>
+                
+                   <div class="two">
+                     <a href="#about us">ABOUT</a><br>
+                
+                    <a href="#flower catogory">FLOWER CATOGORY</a><br>
+                
+                    <a href="#registration form">CONTACT US</a><br>
+                    </div>
+                    <img src="banner1.jpg" alt="">
+                    <h1 id="flower catogory">FLOWER CATOGORY:</h1> <br><br>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus tempora illo a atque 
+                        dolorem neque, debitis, amet, sequi aliquam temporibus veritatis ipsam explicabo enim 
+                        minima laudantium consequuntur. Aliquid, tempora ullam?</p>
+                    <marquee behavior="" direction="">
+                        <img src="flower1.jpeg" alt="" height="500">
+                        <img src="flower2.jpeg" alt="" height="500">
+                        <img src="flower3.jpeg" alt="" height="500">
+                    </marquee>
+                    <h1 id="about us">ABOUT US:</h1><br><br>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum consectetur
+                         porro corporis magnam quod dolores quibusdam veritatis repellendus cumque 
+                         repudiandae? Nam voluptate, enim repellendus ducimus incidunt assumenda! Laborum, reiciendis ipsam.</p>
+                         <img src="banner2.webp" alt="">
+                         <h1 id="Registration form">CONTACT US:</h1>
+                          <form action="suceess.html">
+        <table border="1">
+            <caption id="registration form">Registration Form</caption>
+            <tr>
+                <td><label>Name:</label></td>
+                <td><input type="text" name="name"value=""required/></td></tr>
+
+            <tr> 
+                <td><label>age:</label></td>
+               <td> <input type="text" name="age" value=""/></td></tr>
+                <tr>
+                <td><label>email:</label></td>
+                <td><input type="email" name="email" value=""required/></td></tr>
+            <tr>
+                <td><label>Message:</label></td>
+                <td><textarea></textarea></td></tr>
+                        
+            <tr>
+                <td><button type="submit">submit</button></td></tr>
+        </table>
+    </form>
+
+
+                </nav>
+            </header>
+            <hr>
+
+        </section>
+        <section>
+             <form action="suceess.html">
+        <table border="1">
+            <h1 id="form">Registration Form:</h1>
+            <tr>
+                <td><label>Name:</label></td>
+                <td><input type="text" name="name"value=""required/></td></tr>
+
+            <tr>
+                <td><label>email:</label></td>
+                <td><input type="email" name="email" value=""required/></td></tr>
+                
+            <tr> 
+                <td><label>subject:</label></td>
+               <td> <input type="text" name="subject" value=""/></td></tr>
+            <tr>
+                <td><label>Message:</label></td>
+                <td><textarea></textarea></td></tr>
+                        
+            <tr>
+                <td><button type="submit">send message</button></td></tr>
+        </table>
+    </form>
+        </section>
+    </main>
+</body>
+</html>
